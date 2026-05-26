@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gastronomía | Cultura de México</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+    <header class="encabezado" role="banner">
+        <div class="logo">
+            <img src="images/logo.png" alt="Logo del sitio web sobre cultura de México">
+        </div>
+
+        <nav class="menu" role="navigation" aria-label="Menú principal">
+
+            <a href="index.html" id="link-inicio">Inicio</a>
+
+            <div class="menu-item-padre">
+                <a href="festivales.html" id="link-festivales" aria-haspopup="true" aria-expanded="false">Festivales ▾</a>
+                <ul class="submenu submenu-festivales" role="menu" aria-label="Submenú Festivales">
+                    <li><a href="festivales.html#dia-muertos" class="submenu-link" role="menuitem">Día de los Muertos</a></li>
+                    <li><a href="festivales.html#cinco-mayo" class="submenu-link" role="menuitem">Cinco de Mayo</a></li>
+                    <li><a href="festivales.html#guelaguetza" class="submenu-link" role="menuitem">Guelaguetza</a></li>
+                </ul>
+            </div>
+
+            <div class="menu-item-padre">
+                <a href="gastronomia.html" id="link-gastronomia" aria-current="page" aria-haspopup="true" aria-expanded="false">Gastronomía ▾</a>
+                <ul class="submenu submenu-gastronomia" role="menu" aria-label="Submenú Gastronomía">
+                    <li><a href="#tacos" class="submenu-link" role="menuitem">Tacos</a></li>
+                    <li><a href="#tamales" class="submenu-link" role="menuitem">Tamales</a></li>
+                    <li><a href="#pozole" class="submenu-link" role="menuitem">Pozole</a></li>
+                </ul>
+            </div>
+
+            <a href="contacto.html" id="link-contacto">Contacto</a>
+            <a href="#" id="link-idioma" aria-label="Cambiar idioma entre Español e Inglés">ESP / ENG</a>
+        </nav>
+    </header>
+
+    <main id="contenido-principal">
+
+        <div class="saludo-contenedor" role="status" aria-live="polite">
+            <p id="saludo-dinamico"></p>
+        </div>
+
+        <section class="info-superior" aria-label="Información general sobre la gastronomía mexicana">
+            <div class="info-banner">
+                <img src="images/banner-gastronomia.jpg" alt="Banner sobre la gastronomía mexicana con platillos típicos y colores vibrantes">
+            </div>
+            <div class="info-texto">
+                <h1 id="gast-h1">Gastronomía Mexicana</h1>
+                <p>
+                    <span id="gast-intro">La gastronomía mexicana es una de las más reconocidas del mundo por su variedad,
+                    sabor y tradición. Sus platos representan la diversidad cultural del país y forman
+                    parte esencial de su identidad.</span>
+                </p>
+            </div>
+        </section>
+
+        <section class="bloques-tres" aria-label="Platos tradicionales de la gastronomía mexicana">
+            <article class="bloque" id="tacos">
+                <h2 id="gast-titulo-1">Tacos</h2>
+                <img src="images/tacos.jpg" alt="Plato de tacos mexicanos con tortilla, carne y acompañamientos coloridos">
+                <p id="gast-desc-1">Uno de los platos más populares de México, preparado con tortilla y diversos rellenos.</p>
+            </article>
+
+            <article class="bloque" id="tamales">
+                <h2 id="gast-titulo-2">Tamales</h2>
+                <img src="images/tamales.jpg" alt="Tamales tradicionales de México envueltos en hojas de maíz">
+                <p id="gast-desc-2">Preparación elaborada con masa de maíz y rellenos variados, cocidos en hojas al vapor.</p>
+            </article>
+
+            <article class="bloque" id="pozole">
+                <h2 id="gast-titulo-3">Pozole</h2>
+                <img src="images/pozole.jpg" alt="Plato típico de pozole mexicano con maíz, carne y toppings variados">
+                <p id="gast-desc-3">Sopa tradicional mexicana preparada con maíz, carne y distintos acompañamientos.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="pie-pagina" role="contentinfo">
+        <p id="footer-texto">Proyecto académico - Cultura de México - UNAD - Johan Sebastian Restrepo Ramos</p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Cultura de México</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+    <header class="encabezado" role="banner">
+        <div class="logo">
+            <img src="images/logo.png" alt="Logo del sitio web sobre cultura de México">
+        </div>
+
+        <nav class="menu" role="navigation" aria-label="Menú principal">
+
+            <a href="index.html" id="link-inicio" aria-current="page">Inicio</a>
+
+            <div class="menu-item-padre">
+                <a href="festivales.html" id="link-festivales" aria-haspopup="true" aria-expanded="false">Festivales ▾</a>
+                <ul class="submenu submenu-festivales" role="menu" aria-label="Submenú Festivales">
+                    <li><a href="festivales.html#dia-muertos" class="submenu-link" role="menuitem">Día de los Muertos</a></li>
+                    <li><a href="festivales.html#cinco-mayo" class="submenu-link" role="menuitem">Cinco de Mayo</a></li>
+                    <li><a href="festivales.html#guelaguetza" class="submenu-link" role="menuitem">Guelaguetza</a></li>
+                </ul>
+            </div>
+
+            <div class="menu-item-padre">
+                <a href="gastronomia.html" id="link-gastronomia" aria-haspopup="true" aria-expanded="false">Gastronomía ▾</a>
+                <ul class="submenu submenu-gastronomia" role="menu" aria-label="Submenú Gastronomía">
+                    <li><a href="gastronomia.html#tacos" class="submenu-link" role="menuitem">Tacos</a></li>
+                    <li><a href="gastronomia.html#tamales" class="submenu-link" role="menuitem">Tamales</a></li>
+                    <li><a href="gastronomia.html#pozole" class="submenu-link" role="menuitem">Pozole</a></li>
+                </ul>
+            </div>
+
+            <a href="contacto.html" id="link-contacto">Contacto</a>
+            <a href="#" id="link-idioma" aria-label="Cambiar idioma entre Español e Inglés">ESP / ENG</a>
+        </nav>
+    </header>
+
+    <main id="contenido-principal">
+
+        <div class="saludo-contenedor" role="status" aria-live="polite">
+            <p id="saludo-dinamico"></p>
+        </div>
+
+        <section class="slider-seccion" aria-label="Galería de imágenes de México" id="slider-contenedor">
+            <div class="slider-wrapper">
+                <button id="slider-anterior" class="slider-btn slider-btn-izq" aria-label="Imagen anterior">&#10094;</button>
+
+                <div class="slider-imagen-contenedor">
+                    <img id="slider-img" src="images/banner-mexico.jpg" alt="Imagen representativa de México" class="slider-img">
+                    <div class="slider-overlay">
+                        <h1 class="slider-titulo">Cultura de México</h1>
+                        <p id="slider-texto" class="slider-subtitulo">Tradiciones únicas que enamoran al mundo</p>
+                    </div>
+                </div>
+
+                <button id="slider-siguiente" class="slider-btn slider-btn-der" aria-label="Imagen siguiente">&#10095;</button>
+            </div>
+
+            <div id="slider-puntos" class="slider-puntos" role="tablist" aria-label="Navegación del slider"></div>
+        </section>
+
+        <section class="bloques-tres" aria-label="Secciones principales del sitio">
+            <article class="bloque">
+                <h2 id="home-titulo-festivales">Festivales</h2>
+                <img src="images/dia-muert.jpg" alt="Festival tradicional de México con colores y decoraciones típicas">
+                <p id="home-desc-festivales">Conoce algunas de las celebraciones más importantes del país.</p>
+                <a href="festivales.html" id="home-link-festivales" aria-label="Ver más información sobre los festivales de México">Ver más</a>
+            </article>
+
+            <article class="bloque bloque-datos">
+                <h2 id="home-titulo-datos">¿Sabías esto?</h2>
+                <ul class="datos-lista" aria-label="Datos curiosos sobre México">
+                    <li>
+                        <span class="dato-icono" aria-hidden="true">🌎</span>
+                        <span id="dato-1">México tiene <strong>35 sitios</strong> declarados Patrimonio de la Humanidad por la UNESCO, siendo uno de los países con mayor riqueza cultural del planeta.</span>
+                    </li>
+                    <li>
+                        <span class="dato-icono" aria-hidden="true">🎨</span>
+                        <span id="dato-2">La gastronomía mexicana fue reconocida en <strong>2010</strong> como Patrimonio Cultural Inmaterial de la Humanidad, la primera cocina del mundo en recibir este honor.</span>
+                    </li>
+                    <li>
+                        <span class="dato-icono" aria-hidden="true">💀</span>
+                        <span id="dato-3">El <strong>Día de los Muertos</strong> es una celebración única que combina tradiciones prehispánicas con influencias europeas, declarada también Patrimonio de la Humanidad.</span>
+                    </li>
+                    <li>
+                        <span class="dato-icono" aria-hidden="true">🌽</span>
+                        <span id="dato-4">México es el lugar de origen del <strong>maíz</strong>, alimento base de su cultura y gastronomía desde hace más de 9.000 años.</span>
+                    </li>
+                </ul>
+            </article>
+
+            <article class="bloque">
+                <h2 id="home-titulo-gastronomia">Gastronomía</h2>
+                <img src="images/tacos.jpg" alt="Comida típica mexicana: tacos con diversos ingredientes">
+                <p id="home-desc-gastronomia">Descubre algunos de los platos tradicionales más conocidos de México.</p>
+                <a href="gastronomia.html" id="home-link-gastronomia" aria-label="Ver más información sobre la gastronomía de México">Ver más</a>
+            </article>
+        </section>
+    </main>
+
+    <footer class="pie-pagina" role="contentinfo">
+        <p id="footer-texto">Proyecto académico - Cultura de México - UNAD - Johan Sebastian Restrepo Ramos</p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>

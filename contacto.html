@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Cultura de México</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+    <header class="encabezado" role="banner">
+        <div class="logo">
+            <img src="images/logo.png" alt="Logo del sitio web sobre cultura de México">
+        </div>
+
+        <nav class="menu" role="navigation" aria-label="Menú principal">
+
+            <a href="index.html" id="link-inicio">Inicio</a>
+
+            <div class="menu-item-padre">
+                <a href="festivales.html" id="link-festivales" aria-haspopup="true" aria-expanded="false">Festivales ▾</a>
+                <ul class="submenu submenu-festivales" role="menu" aria-label="Submenú Festivales">
+                    <li><a href="festivales.html#dia-muertos" class="submenu-link" role="menuitem">Día de los Muertos</a></li>
+                    <li><a href="festivales.html#cinco-mayo" class="submenu-link" role="menuitem">Cinco de Mayo</a></li>
+                    <li><a href="festivales.html#guelaguetza" class="submenu-link" role="menuitem">Guelaguetza</a></li>
+                </ul>
+            </div>
+
+            <div class="menu-item-padre">
+                <a href="gastronomia.html" id="link-gastronomia" aria-haspopup="true" aria-expanded="false">Gastronomía ▾</a>
+                <ul class="submenu submenu-gastronomia" role="menu" aria-label="Submenú Gastronomía">
+                    <li><a href="gastronomia.html#tacos" class="submenu-link" role="menuitem">Tacos</a></li>
+                    <li><a href="gastronomia.html#tamales" class="submenu-link" role="menuitem">Tamales</a></li>
+                    <li><a href="gastronomia.html#pozole" class="submenu-link" role="menuitem">Pozole</a></li>
+                </ul>
+            </div>
+
+            <a href="contacto.html" id="link-contacto" aria-current="page">Contacto</a>
+            <a href="#" id="link-idioma" aria-label="Cambiar idioma entre Español e Inglés">ESP / ENG</a>
+        </nav>
+    </header>
+
+    <main class="pagina-contacto" id="contenido-principal">
+
+        <div class="saludo-contenedor" role="status" aria-live="polite">
+            <p id="saludo-dinamico"></p>
+        </div>
+
+        <section class="contacto" aria-labelledby="titulo-contacto">
+            <h1 id="titulo-contacto">Contacto</h1>
+            <p id="contacto-intro">Si deseas obtener más información sobre la cultura de México, puedes comunicarte mediante este espacio académico.</p>
+
+            <div id="form-exito" class="form-exito" style="display:none;" role="alert" aria-live="assertive"></div>
+
+            <form id="form-contacto" aria-label="Formulario de contacto" novalidate>
+
+                <label for="nombre" id="lbl-nombre">Nombre <span aria-hidden="true">*</span></label>
+                <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    aria-required="true"
+                    aria-describedby="error-nombre"
+                    placeholder="Tu nombre completo"
+                    autocomplete="name"
+                >
+                <span id="error-nombre" class="error-campo" role="alert" style="display:none;"></span>
+
+                <label for="correo" id="lbl-correo">Correo <span aria-hidden="true">*</span></label>
+                <input
+                    type="email"
+                    id="correo"
+                    name="correo"
+                    aria-required="true"
+                    aria-describedby="error-correo"
+                    placeholder="ejemplo@correo.com"
+                    autocomplete="email"
+                >
+                <span id="error-correo" class="error-campo" role="alert" style="display:none;"></span>
+
+                <label for="mensaje" id="lbl-mensaje">Mensaje <span aria-hidden="true">*</span></label>
+                <textarea
+                    id="mensaje"
+                    name="mensaje"
+                    rows="6"
+                    aria-required="true"
+                    aria-describedby="error-mensaje"
+                    placeholder="Escribe tu mensaje..."
+                ></textarea>
+                <span id="error-mensaje" class="error-campo" role="alert" style="display:none;"></span>
+
+                <button type="submit" id="btn-enviar" aria-label="Enviar formulario de contacto">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="pie-pagina" role="contentinfo">
+        <p id="footer-texto">Proyecto académico - Cultura de México - UNAD - Johan Sebastian Restrepo Ramos</p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>

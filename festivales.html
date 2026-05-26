@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festivales | Cultura de México</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+    <header class="encabezado" role="banner">
+        <div class="logo">
+            <img src="images/logo.png" alt="Logo del sitio web sobre cultura de México">
+        </div>
+
+        <nav class="menu" role="navigation" aria-label="Menú principal">
+
+            <a href="index.html" id="link-inicio">Inicio</a>
+
+            <div class="menu-item-padre">
+                <a href="festivales.html" id="link-festivales" aria-current="page" aria-haspopup="true" aria-expanded="false">Festivales ▾</a>
+                <ul class="submenu submenu-festivales" role="menu" aria-label="Submenú Festivales">
+                    <li><a href="#dia-muertos" class="submenu-link" role="menuitem">Día de los Muertos</a></li>
+                    <li><a href="#cinco-mayo" class="submenu-link" role="menuitem">Cinco de Mayo</a></li>
+                    <li><a href="#guelaguetza" class="submenu-link" role="menuitem">Guelaguetza</a></li>
+                </ul>
+            </div>
+
+            <div class="menu-item-padre">
+                <a href="gastronomia.html" id="link-gastronomia" aria-haspopup="true" aria-expanded="false">Gastronomía ▾</a>
+                <ul class="submenu submenu-gastronomia" role="menu" aria-label="Submenú Gastronomía">
+                    <li><a href="gastronomia.html#tacos" class="submenu-link" role="menuitem">Tacos</a></li>
+                    <li><a href="gastronomia.html#tamales" class="submenu-link" role="menuitem">Tamales</a></li>
+                    <li><a href="gastronomia.html#pozole" class="submenu-link" role="menuitem">Pozole</a></li>
+                </ul>
+            </div>
+
+            <a href="contacto.html" id="link-contacto">Contacto</a>
+            <a href="#" id="link-idioma" aria-label="Cambiar idioma entre Español e Inglés">ESP / ENG</a>
+        </nav>
+    </header>
+
+    <main id="contenido-principal">
+
+        <div class="saludo-contenedor" role="status" aria-live="polite">
+            <p id="saludo-dinamico"></p>
+        </div>
+
+        <section class="info-superior" aria-label="Información general sobre festivales de México">
+            <div class="info-banner">
+                <img src="images/banner-festivales.jpg" alt="Banner sobre festivales de México con decoraciones y trajes típicos coloridos">
+            </div>
+            <div class="info-texto">
+                <h1 id="fest-h1">Festivales de México</h1>
+                <p>
+                    <span id="fest-intro">Los festivales mexicanos reflejan la historia, la religión, la tradición y el
+                    sentido de comunidad de sus habitantes. Muchas de estas celebraciones mezclan
+                    costumbres indígenas y españolas, convirtiéndose en expresiones culturales
+                    únicas y reconocidas a nivel mundial.</span>
+                </p>
+            </div>
+        </section>
+
+        <section class="bloques-tres" aria-label="Principales festivales de México">
+            <article class="bloque" id="dia-muertos">
+                <h2 id="fest-titulo-1">Día de los Muertos</h2>
+                <img src="images/dia-muertos.jpg" alt="Celebración del Día de los Muertos en México con altares, flores de cempasúchil y velas">
+                <p id="fest-desc-1">Tradición mexicana en la que se honra la memoria de los seres queridos con altares, flores, velas y elementos simbólicos.</p>
+            </article>
+
+            <article class="bloque" id="cinco-mayo">
+                <h2 id="fest-titulo-2">Cinco de Mayo</h2>
+                <img src="images/cinco-mayo.jpg" alt="Celebración del Cinco de Mayo en México con desfiles y trajes históricos">
+                <p id="fest-desc-2">Fecha que conmemora la Batalla de Puebla, recordada por su valor histórico y cultural.</p>
+            </article>
+
+            <article class="bloque" id="guelaguetza">
+                <h2 id="fest-titulo-3">Guelaguetza</h2>
+                <img src="images/guelaguetza.jpg" alt="Festival de la Guelaguetza en Oaxaca con danzantes en trajes típicos coloridos">
+                <p id="fest-desc-3">Una de las celebraciones culturales más importantes de Oaxaca, llena de danza, música y trajes típicos.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="pie-pagina" role="contentinfo">
+        <p id="footer-texto">Proyecto académico - Cultura de México - UNAD - Johan Sebastian Restrepo Ramos</p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
